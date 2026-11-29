@@ -14,6 +14,7 @@
 | GitHub Copilot (تكفي الخطة المجانية Free) | إكمال الشيفرة والمحادثة | للخطة المجانية حدود شهرية لعمليات الإكمال والمحادثة |
 | Gemini API (الحصة المجانية في Google AI Studio) | استدعاء النموذج اللغوي الكبير. أنشئ مفتاحًا باستخدام حساب Google **شخصي** ومرّره عبر سر Codespaces المسمى `GEMINI_API_KEY` | للحصة المجانية حدود لكل دقيقة ولكل يوم (راجع «الافتراضات والقيود» أدناه) |
 | Google Colab (وحدة T4 GPU، الحصة المجانية) | يُستخدم فقط لتدريب LoRA في Lecture 02 | مدة استخدام GPU محدودة. افصل بيئة التشغيل واحذفها عند الانتهاء |
+| حساب AWS مخصّص من الدورة | نشر المحاضرة 07. ادخل باستخدام `aws sso login` | لموارد AWS رسوم. احذفها بعد التمرين والواجب |
 
 إذا أردت التشغيل محليًا على حاسوبك، فثبّت Python 3.12 و[uv](https://docs.astral.sh/uv/)، ونفّذ `uv sync --frozen`، واضبط متغير البيئة `GEMINI_API_KEY`.
 
@@ -58,10 +59,14 @@ uv run python -m scripts.build_rag_index
 
 لإعادة إنشاء قاعدة بيانات التجربة نفسها، أضف `--rebuild` إلى أمر البناء. للعودة إلى قاعدة البيانات المرفقة، نفّذ `unset AIE_RAG_DB`. لا يحتاج وضع Tree ‏(`--tree`) ولا تمرير النص الكامل (`--full-context`) إلى قاعدة بيانات البحث.
 
+## المحاضرة 07 — نشر تطبيق محادثة على AWS
+
+راجع [التمرين والواجب](lectures/07/problem.md) و[قالب التسليم](lectures/07/answer.md). انشر [simplechat](simplechat/) باستخدام Terraform وBedrock. أعد بناء حاوية Codespaces بعد المزامنة لتثبيت Terraform وAWS CLI. تجد ملخص الأوامر في [README للتطبيق](simplechat/README.md).
+
 ## البنية
 
 ```
-.devcontainer/   تعريف بيئة Codespaces ‏(Python 3.12 وuv وNode.js؛ ينفّذ uv sync --frozen عند البدء)
+.devcontainer/   تعريف بيئة Codespaces ‏(Python 3.12 وuv وNode.js, Terraform, AWS CLI؛ ينفّذ uv sync --frozen عند البدء)
 .github/workflows/test.yml  يشغّل الاختبارات لكل Pull Request (فعّل سير العمل في تبويب Actions داخل نسختك المتفرعة)
 app/
   config.py      يقرأ اسم النموذج ومفتاح API
@@ -88,6 +93,7 @@ notebooks/       Lecture 02: دفتر LoRA لـ Google Colab (lora_format_tuning
 scripts/
   build_rag_index.py Lecture 05: ينشئ تضمينات المواد وقاعدة بيانات البحث
   make_sft_dataset.py Lecture 02: يجهّز بيانات التدريب
+simplechat/      تطبيق محادثة على AWS للمحاضرة 07
 tests/           اختبارات (لا تتطلب مفتاح API)
 pyproject.toml / uv.lock  التبعيات وإصداراتها المثبّتة
 ```
@@ -98,7 +104,7 @@ pyproject.toml / uv.lock  التبعيات وإصداراتها المثبّتة
 2. أنجز التمارين والواجب واملأ `lectures/NN/answer.md`
 3. ادفع التغييرات ثم أنشئ Pull Request من فرع العمل إلى `main` **داخل نسختك المتفرعة**
 
-للواجب ثلاثة مستويات: «أساسي» و«تطبيقي» و«متقدم». يكفي إكمال مستوى واحد منها.
+للواجب ثلاثة مستويات: «أساسي» و«تطبيقي» و«متقدم». يكفي إكمال مستوى واحد منها. في المحاضرة 07 اتبع بالترتيب الأساسي والتطبيقي والمتقدم 1 والمتقدم 2، وسلّم ما أنجزت.
 
 ## الافتراضات والقيود
 
