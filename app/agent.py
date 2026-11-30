@@ -78,10 +78,12 @@ FULL_CONTEXT_PROMPT = "<المواد>\n{materials}\n</المواد>\n\nالسؤ�
 
 
 # مرّر النموذج وقت التشغيل (حتى تتمكن الاختبارات من استخدام TestModel دون استدعاء API)
-agent = Agent(instructions=INSTRUCTIONS)
+agent = Agent(instructions=INSTRUCTIONS, output_type=[str, DeferredToolRequests])
 agent.tool_plain(tools.search_materials)
-
-# TODO(تمرين Lecture 03): أنشئ make_quiz في tools.py وسجّلها هنا
+agent.tool_plain(tools.search_glossary)
+agent.tool_plain(tools.get_lecture_summary)
+agent.tool_plain(tools.make_quiz)
+agent.tool_plain(tools.save_learning_log, requires_approval=True)
 
 # Lecture 05: ملف إعداد خوادم MCP. يستخدم صيغة "mcpServers" نفسها المستخدمة في Claude Desktop وCursor
 MCP_CONFIG = Path(__file__).resolve().parent / "mcp_servers.json"
