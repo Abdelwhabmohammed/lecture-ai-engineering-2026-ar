@@ -5,28 +5,21 @@
 إلى النموذج دون استخدام مفتاح API أو استهلاك حصة الاستخدام.
 """
 
-<<<<<<< HEAD
-from pydantic_ai import DeferredToolRequests, DeferredToolResults
-=======
 import json
 
-from pydantic_ai import DeferredToolRequests
->>>>>>> 2117dbb (Translate Lecture 05 RAG exercises and runtime (ar; data pending))
+from pydantic_ai import DeferredToolRequests, DeferredToolResults
 from pydantic_ai.messages import ToolCallPart, ToolReturnPart
 from pydantic_ai.models.test import TestModel
 
 from app.agent import agent
 
-<<<<<<< HEAD
 BASE_TOOLS = {
+    "search_materials",
     "search_glossary",
     "get_lecture_summary",
     "make_quiz",
     "save_learning_log",
 }
-=======
-BASE_TOOLS = {"search_materials"}
->>>>>>> 2117dbb (Translate Lecture 05 RAG exercises and runtime (ar; data pending))
 
 
 def _parts(result, kind):
@@ -57,8 +50,8 @@ def test_material_result_reaches_the_model(monkeypatch):
     with agent.override(model=model):
         result = agent.run_sync("ما هو RAG؟")
     returns = _parts(result, ToolReturnPart)
-<<<<<<< HEAD
-    assert returns and returns[0].tool_name == "search_glossary"
+    assert returns and returns[0].tool_name == "search_materials"
+    assert json.loads(returns[0].content)["results"] == [hit]
 
 
 def test_learning_log_waits_for_approval_then_saves(tmp_path, monkeypatch):
@@ -81,7 +74,3 @@ def test_learning_log_waits_for_approval_then_saves(tmp_path, monkeypatch):
 
     assert completed.output
     assert list(tools.LOG_DIR.glob("*.json"))
-=======
-    assert returns and returns[0].tool_name == "search_materials"
-    assert json.loads(returns[0].content)["results"] == [hit]
->>>>>>> 2117dbb (Translate Lecture 05 RAG exercises and runtime (ar; data pending))

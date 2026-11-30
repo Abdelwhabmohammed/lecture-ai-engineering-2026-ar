@@ -84,6 +84,33 @@ def get_lecture_summary(lecture: int) -> str:
         return f"النقاط الرئيسة لـ Lecture {lecture:02d} غير متاحة بعد. المحاضرات المتاحة: {', '.join(available)}"
     return path.read_text(encoding="utf-8")
 
+def make_quiz(lecture: int) -> str:
+    """أنشئ سؤالًا قصيرًا من مصطلح في المحاضرة المطلوبة."""
+    terms = [term for term in load_glossary() if term["lecture"] == lecture]
+    if not terms:
+        return f"لا توجد مصطلحات للمحاضرة {lecture}. اختر رقم محاضرة موجودًا في المسرد."
+
+    term = random.choice(terms)
+    return json.dumps(
+        {
+            "question": f"ما معنى {term['term']}؟",
+            "answer": term["definition"],
+        },
+        ensure_ascii=False,
+    )
+
+def save_learning_log(topic: str, learning: str) -> str:
+    """احفظ نقطة تعلم في سجل JSON داخل مجلد learning_log."""
+    LOG_DIR.mkdir(parents=True, exist_ok=True)
+    record = {
+        "topic": topic,
+        "learning": learning,
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "id": str(uuid4()),
+    }
+    path = LOG_DIR / f"{datetime.now(timezone.utc):%Y%m%d-%H%M%S}-{uuid4().hex[:8]}.json"
+    path.write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
+    return f"تم الحفظ في learning_log/{path.name}"
 
 def search_materials(query: str) -> str:
     """ابحث في مواد المحاضرات الرئيسة من Lecture 01 إلى Lecture 03، وأعِد نصوص الصفحات ذات الصلة وعناوينها وأرقام صفحاتها.

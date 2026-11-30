@@ -26,7 +26,8 @@ server = MCPServer(
 # أتح الدالة نفسها المستخدمة في Lecture 03 كأداة MCP؛ تتحول سلسلة توثيقها وتلميحات أنواعها إلى وصف الأداة
 server.tool()(tools.search_glossary)
 
-# TODO(الواجب الأساسي): أتح get_lecture_summary أيضًا
+server.tool()(tools.get_lecture_summary)
+server.tool()(tools.make_quiz)
 
 
 def main() -> None:
