@@ -1,0 +1,3 @@
+{"id": "lec01-5steps", "question": "ما المراحل الخمس لهندسة الذكاء الاصطناعي التي شرحتها المحاضرة 01؟", "expect_lecture": 1}
+{"id": "lec02-lora", "question": "وفقًا للمحاضرة 02، ما الذي تثبّته LoRA وما الذي تدرّبه؟", "expect_lecture": 2}
+{"id": "lec03-loop", "question": "كيف شرحت المحاضرة 03 آلية الحلقة في الوكيل؟", "expect_lecture": 3}

@@ -63,11 +63,20 @@ uv run python -m scripts.build_rag_index
 
 راجع [التمرين والواجب](lectures/07/problem.md) و[قالب التسليم](lectures/07/answer.md). انشر [simplechat](simplechat/) باستخدام Terraform وBedrock. أعد بناء حاوية Codespaces بعد المزامنة لتثبيت Terraform وAWS CLI. تجد ملخص الأوامر في [README للتطبيق](simplechat/README.md).
 
+## المحاضرة 08 — تسجيل التغييرات وبوابة الجودة
+
+راجع [التمرين والواجب](lectures/08/problem.md) و[قالب الإجابة](lectures/08/answer.md). تشغّل البوابة الاختبارات وحالات التراجع بالترتيب وتخزّن النتائج محليًا في MLflow.
+
+```bash
+uv run --with mlflow==3.18.0 python -m app.gate
+uv run python -m app.gate --stage 0
+uv run --with mlflow==3.18.0 mlflow server --backend-store-uri sqlite:///.cache/mlflow/mlflow.db --port 5000
+```
+
 ## البنية
 
 ```
 .devcontainer/   تعريف بيئة Codespaces ‏(Python 3.12 وuv وNode.js, Terraform, AWS CLI؛ ينفّذ uv sync --frozen عند البدء)
-.github/workflows/test.yml  يشغّل الاختبارات لكل Pull Request (فعّل سير العمل في تبويب Actions داخل نسختك المتفرعة)
 app/
   config.py      يقرأ اسم النموذج ومفتاح API
   ask.py         Lecture 01: يطرح سؤالًا على النموذج اللغوي الكبير
@@ -78,10 +87,12 @@ app/
   mcp_server.py  Lecture 06: خادم MCP يتيح المسرد
   mcp_agent.py   Lecture 06: وكيل يستخدم أدوات خوادم MCP (عميل MCP)
   mcp_servers.json Lecture 06: إعداد خوادم MCP المستخدمة (بصيغة mcpServers)
+  gate.py        المحاضرة 08: بوابة الجودة والتسجيل في MLflow
 data/
   glossary.json  مسرد المقرر
   lectures/      النقاط الرئيسة لكل محاضرة
   eval/          Lecture 04: مجموعة التقييم (lec04_cases.jsonl) ومعاييره (rubric.md)
+                  المحاضرة 08: الحالات والإعداد وخط الأساس (lec08_*)
   rag_data/      Lecture 05: نصوص المواد (lectures.json)، وفهرس المحتويات (tree.json)، والعلاقات بين الصفحات والمصطلحات (graph.json)، وقاعدة بيانات البحث (index.sqlite3)
 tools/
   annotate.py    Lecture 04: واجهة تصنيف المجموعة (Streamlit؛ يُضاف مؤقتًا عبر uv run --with)
@@ -89,6 +100,7 @@ tools/
 lectures/NN/
   problem.md     تمارين وواجبات المحاضرة
   answer.md      ملف تملؤه وتسلّمه
+  08/gate.yml    المحاضرة 08: قالب GitHub Actions
 notebooks/       Lecture 02: دفتر LoRA لـ Google Colab (lora_format_tuning.ipynb)
 scripts/
   build_rag_index.py Lecture 05: ينشئ تضمينات المواد وقاعدة بيانات البحث
