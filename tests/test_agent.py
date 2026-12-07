@@ -28,6 +28,8 @@ def _parts(result, kind):
 
 def test_base_tools_are_registered_and_called(monkeypatch):
     monkeypatch.setattr("app.retrieval.search", lambda *args, **kwargs: [])
+def test_base_tools_are_registered_and_called(monkeypatch):
+    monkeypatch.setattr("app.retrieval.search", lambda *args, **kwargs: [])
     model = TestModel()
     with agent.override(model=model):
         result = agent.run_sync("ما هو LoRA؟")
@@ -43,6 +45,10 @@ def test_base_tools_are_registered_and_called(monkeypatch):
     assert result.output
 
 
+def test_material_result_reaches_the_model(monkeypatch):
+    hit = {"page_id": "lec02-main-p052", "lecture": 2, "page": 52, "content": "تبقى الأوزان الأصلية ثابتة"}
+    monkeypatch.setattr("app.retrieval.search", lambda *args, **kwargs: [hit])
+    model = TestModel(call_tools=["search_materials"])
 def test_material_result_reaches_the_model(monkeypatch):
     hit = {"page_id": "lec02-main-p052", "lecture": 2, "page": 52, "content": "تبقى الأوزان الأصلية ثابتة"}
     monkeypatch.setattr("app.retrieval.search", lambda *args, **kwargs: [hit])

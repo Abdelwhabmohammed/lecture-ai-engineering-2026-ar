@@ -5,6 +5,7 @@
 
 import os
 from pathlib import Path
+from pathlib import Path
 
 # النموذج الافتراضي. اضبط متغير البيئة AIE_MODEL لتغييره.
 #   مثال: export AIE_MODEL=gemini-3.5-flash

@@ -14,6 +14,7 @@
 | GitHub Copilot (تكفي الخطة المجانية Free) | إكمال الشيفرة والمحادثة | للخطة المجانية حدود شهرية لعمليات الإكمال والمحادثة |
 | Gemini API (الحصة المجانية في Google AI Studio) | استدعاء النموذج اللغوي الكبير. أنشئ مفتاحًا باستخدام حساب Google **شخصي** ومرّره عبر سر Codespaces المسمى `GEMINI_API_KEY` | للحصة المجانية حدود لكل دقيقة ولكل يوم (راجع «الافتراضات والقيود» أدناه) |
 | Google Colab (وحدة T4 GPU، الحصة المجانية) | يُستخدم فقط لتدريب LoRA في Lecture 02 | مدة استخدام GPU محدودة. افصل بيئة التشغيل واحذفها عند الانتهاء |
+| حساب AWS مخصّص من الدورة | نشر المحاضرة 07. ادخل باستخدام `aws sso login` | لموارد AWS رسوم. احذفها بعد التمرين والواجب |
 
 إذا أردت التشغيل محليًا على حاسوبك، فثبّت Python 3.12 و[uv](https://docs.astral.sh/uv/)، ونفّذ `uv sync --frozen`، واضبط متغير البيئة `GEMINI_API_KEY`.
 
@@ -36,7 +37,7 @@ uv run python -m app.ask "ما هو LoRA؟"
 
 ## Lecture 05: البحث في مواد المحاضرات
 
-تتضمن هذه النسخة التجريبية قاعدة بحث تضم 214 صفحة من محاضرات Lecture 01–03 الرئيسية. تستخدم متجهات المصدر الياباني وترجع النص المترجم. يشمل تمرير النص الكامل حاليًا 6 مستندات و342 صفحة. تبقى إضافة التوجيه الافتتاحي وتمارين Lecture 01 وLecture 02.
+تغطي قاعدة البحث المرفقة 214 صفحة من المواد الرئيسة للمحاضرات 01 إلى 03. تستخدم متجهات المصدر الياباني وتعيد النص المترجم. يشمل تمرير النص الكامل 8 مستندات و398 صفحة، بما في ذلك تمارين المحاضرتين 01 و02.
 
 تجد خطوات التمرين والواجب في [lectures/05/problem.md](lectures/05/problem.md)، وتسجّل النتائج في [lectures/05/answer.md](lectures/05/answer.md).
 
@@ -58,11 +59,24 @@ uv run python -m scripts.build_rag_index
 
 لإعادة إنشاء قاعدة بيانات التجربة نفسها، أضف `--rebuild` إلى أمر البناء. للعودة إلى قاعدة البيانات المرفقة، نفّذ `unset AIE_RAG_DB`. لا يحتاج وضع Tree ‏(`--tree`) ولا تمرير النص الكامل (`--full-context`) إلى قاعدة بيانات البحث.
 
+## المحاضرة 07 — نشر تطبيق محادثة على AWS
+
+راجع [التمرين والواجب](lectures/07/problem.md) و[قالب التسليم](lectures/07/answer.md). انشر [simplechat](simplechat/) باستخدام Terraform وBedrock. أعد بناء حاوية Codespaces بعد المزامنة لتثبيت Terraform وAWS CLI. تجد ملخص الأوامر في [README للتطبيق](simplechat/README.md).
+
+## المحاضرة 08 — تسجيل التغييرات وبوابة الجودة
+
+راجع [التمرين والواجب](lectures/08/problem.md) و[قالب الإجابة](lectures/08/answer.md). تشغّل البوابة الاختبارات وحالات التراجع بالترتيب وتخزّن النتائج محليًا في MLflow.
+
+```bash
+uv run --with mlflow==3.18.0 python -m app.gate
+uv run python -m app.gate --stage 0
+uv run --with mlflow==3.18.0 mlflow server --backend-store-uri sqlite:///.cache/mlflow/mlflow.db --port 5000
+```
+
 ## البنية
 
 ```
-.devcontainer/   تعريف بيئة Codespaces ‏(Python 3.12 وuv وNode.js؛ ينفّذ uv sync --frozen عند البدء)
-.github/workflows/test.yml  يشغّل الاختبارات لكل Pull Request (فعّل سير العمل في تبويب Actions داخل نسختك المتفرعة)
+.devcontainer/   تعريف بيئة Codespaces ‏(Python 3.12 وuv وNode.js, Terraform, AWS CLI؛ ينفّذ uv sync --frozen عند البدء)
 app/
   config.py      يقرأ اسم النموذج ومفتاح API
   ask.py         Lecture 01: يطرح سؤالًا على النموذج اللغوي الكبير
@@ -73,10 +87,12 @@ app/
   mcp_server.py  Lecture 06: خادم MCP يتيح المسرد
   mcp_agent.py   Lecture 06: وكيل يستخدم أدوات خوادم MCP (عميل MCP)
   mcp_servers.json Lecture 06: إعداد خوادم MCP المستخدمة (بصيغة mcpServers)
+  gate.py        المحاضرة 08: بوابة الجودة والتسجيل في MLflow
 data/
   glossary.json  مسرد المقرر
   lectures/      النقاط الرئيسة لكل محاضرة
   eval/          Lecture 04: مجموعة التقييم (lec04_cases.jsonl) ومعاييره (rubric.md)
+                  المحاضرة 08: الحالات والإعداد وخط الأساس (lec08_*)
   rag_data/      Lecture 05: نصوص المواد (lectures.json)، وفهرس المحتويات (tree.json)، والعلاقات بين الصفحات والمصطلحات (graph.json)، وقاعدة بيانات البحث (index.sqlite3)
 tools/
   annotate.py    Lecture 04: واجهة تصنيف المجموعة (Streamlit؛ يُضاف مؤقتًا عبر uv run --with)
@@ -84,10 +100,12 @@ tools/
 lectures/NN/
   problem.md     تمارين وواجبات المحاضرة
   answer.md      ملف تملؤه وتسلّمه
+  08/gate.yml    المحاضرة 08: قالب GitHub Actions
 notebooks/       Lecture 02: دفتر LoRA لـ Google Colab (lora_format_tuning.ipynb)
 scripts/
   build_rag_index.py Lecture 05: ينشئ تضمينات المواد وقاعدة بيانات البحث
   make_sft_dataset.py Lecture 02: يجهّز بيانات التدريب
+simplechat/      تطبيق محادثة على AWS للمحاضرة 07
 tests/           اختبارات (لا تتطلب مفتاح API)
 pyproject.toml / uv.lock  التبعيات وإصداراتها المثبّتة
 ```
@@ -98,7 +116,7 @@ pyproject.toml / uv.lock  التبعيات وإصداراتها المثبّتة
 2. أنجز التمارين والواجب واملأ `lectures/NN/answer.md`
 3. ادفع التغييرات ثم أنشئ Pull Request من فرع العمل إلى `main` **داخل نسختك المتفرعة**
 
-للواجب ثلاثة مستويات: «أساسي» و«تطبيقي» و«متقدم». يكفي إكمال مستوى واحد منها.
+للواجب ثلاثة مستويات: «أساسي» و«تطبيقي» و«متقدم». يكفي إكمال مستوى واحد منها. في المحاضرة 07 اتبع بالترتيب الأساسي والتطبيقي والمتقدم 1 والمتقدم 2، وسلّم ما أنجزت.
 
 ## الافتراضات والقيود
 

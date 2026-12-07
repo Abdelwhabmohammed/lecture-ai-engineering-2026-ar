@@ -15,3 +15,12 @@ learning_log/
 
 # Lecture 05: قاعدة بيانات البحث التي يُعاد إنشاؤها من المواد
 .cache/rag/
+<<<<<<< HEAD
+=======
+
+# Lecture 08: local MLflow data
+.cache/mlflow/
+mlflow.db
+mlruns/
+mlartifacts/
+>>>>>>> upstream/main

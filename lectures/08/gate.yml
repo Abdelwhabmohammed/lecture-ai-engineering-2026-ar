@@ -1,0 +1,36 @@
+# Copy this template into .github/workflows/gate.yml in your own fork.
+name: "بوابة الجودة"
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      PYDANTIC_AI_NO_BANNER: "1"
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: "تثبيت uv والاعتماديات"
+        run: |
+          pipx install uv
+          uv sync --frozen
+
+      - name: "المرحلة 0 (اختبارات بلا مفتاح API)"
+        run: uv run python -m app.gate --stage 0 --no-record
+
+      - name: "المرحلة 1 (حالات تراجع بمفتاح API)"
+        if: env.GEMINI_API_KEY != ''
+        run: uv run python -m app.gate --no-record
+
+      - name: "مفتاح API غير موجود"
+        if: env.GEMINI_API_KEY == ''
+        run: |
+          echo "::warning::لم تُشغّل المرحلة 1 لأن GEMINI_API_KEY غير موجود في أسرار Actions."
