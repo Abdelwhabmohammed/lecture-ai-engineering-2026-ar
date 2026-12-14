@@ -37,8 +37,8 @@ git switch -c lec04
 أنشئ فرعًا من شيفرة البداية في مستودع المقرر (الوسم `lec04-start`).
 
 ```bash
-git fetch https://github.com/matsuolab/lecture-ai-engineering-2026.git tag lec04-start
-git switch -c lec04 lec04-start
+git fetch --no-tags https://github.com/matsuolab/lecture-ai-engineering-2026-ar.git refs/tags/lec04-start
+git switch -c lec04 FETCH_HEAD
 ```
 
 ### شكل التقييم اليوم
