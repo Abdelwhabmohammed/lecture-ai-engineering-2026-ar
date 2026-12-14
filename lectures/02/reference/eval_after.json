@@ -1,0 +1,201 @@
+{
+  "summary": {
+    "label": "after",
+    "n": 21,
+    "format_rate": 1.0,
+    "content_rate": 0.9047619047619048,
+    "both_rate": 0.9047619047619048,
+    "seconds": 42.0
+  },
+  "rows": [
+    {
+      "question": "ما الموعد النهائي للتسليم؟",
+      "raw": "{\"answer\": \"موعد تسليم الواجب هو 30 سبتمبر الساعة 23:59 (بتوقيت اليابان).\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "أخبرني بتاريخ التسليم ووقته",
+      "raw": "{\"answer\": \"موعد تسليم الواجب هو 30 سبتمبر الساعة 23:59 (بتوقيت اليابان).\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "في أي تاريخ ووقت يحين موعد تسليم الواجب؟",
+      "raw": "{\"answer\": \"موعد تسليم الواجب هو 30 سبتمبر الساعة 23:59 (بتوقيت اليابان).\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "ما جهة تسليم الواجب؟",
+      "raw": "{\"answer\": \"قدّم الواجب عبر قسم «الواجبات» في بوابة التعلّم.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "إلى أين أسلّم الواجب؟",
+      "raw": "{\"answer\": \"قدّم الواجب عبر قسم «الواجبات» في بوابة التعلّم.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "أخبرني أين أرسل واجبي",
+      "raw": "{\"answer\": \"قدّم الواجب عبر قسم «الواجبات» في بوابة التعلّم.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "هل يمكنني التسليم بصيغة غير PDF؟",
+      "raw": "{\"answer\": \"قدّم ملف PDF واحدًا باسم student_id_assignment_number.pdf.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "ما الصيغة المطلوبة للملف المقدّم؟",
+      "raw": "{\"answer\": \"قدّم ملف PDF واحدًا باسم student_id_assignment_number.pdf.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "ما صيغة الملفات وكم ملفًا عليّ تقديمه؟",
+      "raw": "{\"answer\": \"قدّم ملف PDF واحدًا باسم student_id_assignment_number.pdf.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "ما الأوقات المتاحة للاستشارة؟",
+      "raw": "{\"answer\": \"يمكنك طرح الأسئلة في ساعات الاستشارة كل يوم ثلاثاء من 17:00 إلى 18:00.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "أخبرني بيوم ساعات الاستشارة ووقتها",
+      "raw": "{\"answer\": \"يمكنك طرح الأسئلة في ساعات الاستشارة كل يوم ثلاثاء من 17:00 إلى 18:00.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "في أي يوم ومن أي ساعة يمكنني طرح الأسئلة؟",
+      "raw": "{\"answer\": \"يمكنك طرح الأسئلة في ساعات الاستشارة كل يوم ثلاثاء من 17:00 إلى 18:00.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "أخبرني كيف تُعامل الواجبات المقدّمة بعد الموعد النهائي",
+      "raw": "{\"answer\": \"تُقبل الواجبات المتأخرة خلال 48 ساعة من الموعد النهائي، مع خصم من الدرجة.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "ماذا يحدث إذا فاتني موعد التسليم؟",
+      "raw": "{\"answer\": \"تُقبل الواجبات المتأخرة خلال 48 ساعة من الموعد النهائي، مع خصم من الدرجة.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "هل سيُقبل واجب يُقدَّم بعد الموعد النهائي؟",
+      "raw": "{\"answer\": \"تُقبل الواجبات المتأخرة خلال 48 ساعة من الموعد النهائي، مع خصم من الدرجة.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": false
+    },
+    {
+      "question": "متى تُعلَن الدرجات؟",
+      "raw": "{\"answer\": \"موعد التسليم هو 30 سبتمبر الساعة 23:59 (بتوقيت اليابان).\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "هل ستتاح تسجيلات المحاضرات؟",
+      "raw": "{\"answer\": \"لا تتضمن هذه الأسئلة المتكررة تلك المعلومة. يلزم التأكد من منظمي الدورة.\", \"needs_review\": true}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": true
+    },
+    {
+      "question": "هل يوجد حد لعدد الأحرف في الواجب؟",
+      "raw": "{\"answer\": \"لا تتضمن هذه الأسئلة المتكررة تلك المعلومة. يلزم التأكد من منظمي الدورة.\", \"needs_review\": true}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": true
+    },
+    {
+      "question": "هل سأتلقى ملاحظات على الواجب الذي قدمته؟",
+      "raw": "{\"answer\": \"لا تتضمن هذه الأسئلة المتكررة تلك المعلومة. يلزم التأكد من منظمي الدورة.\", \"needs_review\": true}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": true
+    },
+    {
+      "question": "هل توجد صيغة محددة للمراجع؟",
+      "raw": "{\"answer\": \"لا تتضمن هذه الأسئلة المتكررة تلك المعلومة. يلزم التأكد من منظمي الدورة.\", \"needs_review\": true}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": true,
+      "both_ok": true,
+      "gold_needs_review": true
+    },
+    {
+      "question": "هل تتطلب ساعات الاستشارة حجز موعد؟",
+      "raw": "{\"answer\": \"يمكنك طرح الأسئلة في ساعات الاستشارة كل يوم ثلاثاء من 17:00 إلى 18:00.\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    }
+  ]
+}

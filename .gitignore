@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# احفظ مفاتيح API ضمن أسرار Codespaces وأبقها خارج Git.
+.env
+.env.*
+
+# حافظ على خصوصية سجلات التعلّم الشخصية لواجب المحاضرة 03.
+learning_log/
+
+# macOS
+.DS_Store
