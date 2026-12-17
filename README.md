@@ -73,6 +73,12 @@ uv run python -m app.gate --stage 0
 uv run --with mlflow==3.18.0 mlflow server --backend-store-uri sqlite:///.cache/mlflow/mlflow.db --port 5000
 ```
 
+## المحاضرة 09 — تشغيل open-quri ومقارنة الإجابات بعد تعديل واحد في تعليمات النظام
+
+راجع [التمرين والواجب](lectures/09/problem.md) و[قالب الإجابة](lectures/09/answer.md).
+
+شغّل [matsuolab/open-quri](https://github.com/matsuolab/open-quri) في Codespaces أو على حاسوبك باستخدام ملف ZIP الموزّع لفهرس المواد. سلّم النتائج في `answer.md` في نسختك المتفرعة من مستودع المقرر.
+
 ## البنية
 
 ```
