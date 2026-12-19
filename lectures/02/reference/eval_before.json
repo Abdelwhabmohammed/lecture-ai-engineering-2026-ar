@@ -1,0 +1,201 @@
+{
+  "summary": {
+    "label": "before",
+    "n": 21,
+    "format_rate": 0.09523809523809523,
+    "content_rate": 0.0,
+    "both_rate": 0.0,
+    "seconds": 58.9
+  },
+  "rows": [
+    {
+      "question": "ما الموعد النهائي للتسليم؟",
+      "raw": "{\"answer\": \"30 سبتمبر الساعة 23:59\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "أخبرني بتاريخ التسليم ووقته",
+      "raw": "{\"answer\": \"30 سبتمبر الساعة 23:59\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "في أي تاريخ ووقت يحين موعد تسليم الواجب؟",
+      "raw": "{\"answer\": \"30 سبتمبر الساعة 23:59\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "ما جهة تسليم الواجب؟",
+      "raw": "{\"answer\": \"قسم «الواجبات» في بوابة التعلّم\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "إلى أين أسلّم الواجب؟",
+      "raw": "{\"answer\": \"حدّد وجهة التسليم في قسم «الواجبات» في بوابة التعلّم وقدّم ملف PDF واحدًا. يتم التسليم في ساعات الاستشارة كل يوم ثلاثاء من 17:00 إلى 18:00.\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "أخبرني أين أرسل واجبي",
+      "raw": "{\"answer\": \"قسم «الواجبات» في بوابة التعلّم\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "هل يمكنني التسليم بصيغة غير PDF؟",
+      "raw": "{\"answer\": \"يلزم التأكد\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "ما الصيغة المطلوبة للملف المقدّم؟",
+      "raw": "{\"answer\": \"ملف PDF واحد باسم student_id_assignment_number.pdf\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "ما صيغة الملفات وكم ملفًا عليّ تقديمه؟",
+      "raw": "{\"answer\": \"ملف PDF واحد، أقدّم ملفًا واحدًا\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "ما الأوقات المتاحة للاستشارة؟",
+      "raw": "{\"answer\": \"ساعات الاستشارة يوم الثلاثاء من 17:00 إلى 18:00\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "أخبرني بيوم ساعات الاستشارة ووقتها",
+      "raw": "{\"answer\": \"الثلاثاء من 17:00 إلى 18:00\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "في أي يوم ومن أي ساعة يمكنني طرح الأسئلة؟",
+      "raw": "{\"answer\": \"الثلاثاء من 17:00 إلى 18:00\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "أخبرني كيف تُعامل الواجبات المقدّمة بعد الموعد النهائي",
+      "raw": "{\"answer\": \"يُقبل الواجب خلال 48 ساعة بعد الموعد النهائي مع خصم من الدرجة.\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "ماذا يحدث إذا فاتني موعد التسليم؟",
+      "raw": "{\"answer\": \"يُقبل خلال 48 ساعة من الموعد النهائي مع خصم درجات\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "هل سيُقبل واجب يُقدَّم بعد الموعد النهائي؟",
+      "raw": "{\"answer\": \"يلزم التأكد\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": false
+    },
+    {
+      "question": "متى تُعلَن الدرجات؟",
+      "raw": "{\"answer\": \"يلزم التأكد\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "هل ستتاح تسجيلات المحاضرات؟",
+      "raw": "{\"answer\": \"لا\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "هل يوجد حد لعدد الأحرف في الواجب؟",
+      "raw": "{\"answer\": \"لا يوجد\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "هل سأتلقى ملاحظات على الواجب الذي قدمته؟",
+      "raw": "{\"answer\": \"يلزم التأكد\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "هل توجد صيغة محددة للمراجع؟",
+      "raw": "{\"answer\": \"يلزم التأكد\"}",
+      "format_ok": false,
+      "format_reason": "missing_key",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    },
+    {
+      "question": "هل تتطلب ساعات الاستشارة حجز موعد؟",
+      "raw": "{\"answer\": \"لا\", \"needs_review\": false}",
+      "format_ok": true,
+      "format_reason": "",
+      "content_ok": false,
+      "both_ok": false,
+      "gold_needs_review": true
+    }
+  ]
+}

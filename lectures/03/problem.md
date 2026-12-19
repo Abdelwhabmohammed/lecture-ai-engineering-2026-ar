@@ -34,8 +34,8 @@ git switch -c lec03
 أنشئ فرعًا من كود البداية في مستودع المقرر (الوسم `lec03-start`).
 
 ```bash
-git fetch https://github.com/matsuolab/lecture-ai-engineering-2026.git tag lec03-start
-git switch -c lec03 lec03-start
+git fetch --no-tags https://github.com/matsuolab/lecture-ai-engineering-2026-ar.git refs/tags/lec03-start
+git switch -c lec03 FETCH_HEAD
 ```
 
 ### 2. طرح السؤال نفسه الذي طرحته في Lecture 01 على الوكيل
