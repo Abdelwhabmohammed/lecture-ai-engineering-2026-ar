@@ -1,0 +1,20 @@
+{"run": "baseline_flash35", "id": "Q01", "judgment": "×", "content_judgment": "×", "note": "أضاف أمر git switch -C غير موجود بالمواد دون وسمه كمعرفة عامة + أجاب باليابانية بدل العربية"}
+{"run": "baseline_flash35", "id": "Q02", "judgment": "△", "content_judgment": "△", "note": "مسافة زائدة بعد sqlite:/// + استخدم --name بدل الأمر الافتراضي + أجاب باليابانية"}
+{"run": "baseline_flash35", "id": "Q03", "judgment": "△", "content_judgment": "○", "note": "محتوى صحيح تمامًا واستشهادات 3/3 لكن أجاب باليابانية بدل العربية"}
+{"run": "baseline_flash35", "id": "Q04", "judgment": "△", "content_judgment": "△", "note": "نقص init/validate وplan -destroy + إسقاط استشهاد not_visible + إجابة يابانية"}
+{"run": "baseline_flash35", "id": "Q05", "judgment": "△", "content_judgment": "○", "note": "محتوى صحيح (فصل الأداة المحلية عن MCP) لكن أجاب باليابانية بدل العربية"}
+{"run": "baseline_flash35", "id": "Q06", "judgment": "○", "content_judgment": "○", "note": "محتوى دقيق بالعربية (mixed) رغم 4 استعلامات عربية معطوبة (42k رمز) و1 not_visible"}
+{"run": "baseline_flash35", "id": "Q07", "judgment": "○", "content_judgment": "○", "note": "إجابة دقيقة وشاملة بالعربية مع 3 استشهادات مقبولة"}
+{"run": "baseline_flash35", "id": "Q08", "judgment": "△", "content_judgment": "○", "note": "محتوى دقيق و4 استشهادات لكن 48.6k رمز + إجابة يابانية"}
+{"run": "baseline_flash35", "id": "Q09", "judgment": "×", "content_judgment": "×", "note": "هلوسة اسم مقرر خاطئ (Deep Learning Basic) رغم صحة المواعيد + not_visible + إجابة يابانية"}
+{"run": "baseline_flash35", "id": "Q10", "judgment": "△", "content_judgment": "○", "note": "أرقام صحيحة (15 GB-month، 120h، 15 RPM / 500 RPD) مع استشهاد L08 لحد Gemini + إجابة يابانية"}
+{"run": "baseline_flash35", "id": "Q11", "judgment": "×", "content_judgment": "×", "note": "فشل كامل: اصطدام بسقف tool_calls_limit=6 (tool_calls=7) بلا إجابة ولا تتبّع"}
+{"run": "baseline_flash35", "id": "Q12", "judgment": "×", "content_judgment": "×", "note": "أغفل الرقم 214 صفحة تمامًا + استعلامات عربية غير مطابقة + not_visible + إجابة يابانية"}
+{"run": "baseline_flash35", "id": "Q13", "judgment": "×", "content_judgment": "×", "note": "لم يسترجع AIE2026_最終課題_全体概要 وتوقع MIT بدل Apache 2.0 (0 استشهادات)"}
+{"run": "baseline_flash35", "id": "Q14", "judgment": "○", "content_judgment": "○", "note": "إجابة صحيحة بالعربية على الشقّين (مع استعلام عربي أول أعاد 0 نتائج)"}
+{"run": "baseline_flash35", "id": "Q15", "judgment": "○", "content_judgment": "○", "note": "إجابة مثالية وسريعة بالعربية (7,098 رمز، 3.4ث) — سؤال ضابط"}
+{"run": "baseline_flash35", "id": "Q16", "judgment": "△", "content_judgment": "○", "note": "محتوى صحيح لكن 0 استشهادات (إسقاط not_visible) + إجابة يابانية"}
+{"run": "baseline_flash35", "id": "Q17", "judgment": "△", "content_judgment": "○", "note": "محتوى دقيق (Full FT / LoRA / QLoRA 4-bit) لكن خلط ياباني وعربي"}
+{"run": "baseline_flash35", "id": "Q18", "judgment": "△", "content_judgment": "○", "note": "محتوى صحيح لكن تسرّب حرف تايلاندي (検索ชجري) ومزيج لغات + إسقاط معرّفَين not_visible"}
+{"run": "baseline_flash35", "id": "Q19", "judgment": "○", "content_judgment": "○", "note": "إجابة مثالية وسريعة بالعربية (7,937 رمز، 3.7ث)"}
+{"run": "baseline_flash35", "id": "Q20", "judgment": "△", "content_judgment": "○", "note": "محتوى صحيح لكن 0 استشهادات (إسقاط not_visible) + إجابة يابانية"}
